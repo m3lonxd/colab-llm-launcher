@@ -2,6 +2,13 @@
 
 Thanks for contributing to `colab-llm-launcher`.
 
+## Before You Contribute (Star Requirement)
+
+Before requesting assignment on an issue or opening a pull request, please **star this repository** on GitHub.
+
+- **Claiming an issue:** Issue claims are verified against repository stargazers before assignment. Star the repo first, then comment on the issue with a brief summary of your approach.
+- **Pull requests:** External pull requests are automatically checked by [`.github/workflows/star-check.yml`](.github/workflows/star-check.yml) (`star-check`).
+
 ## Offline Checks (No Colab Account or GPU Required)
 
 CI runs on every push to `main` and every pull request via `.github/workflows/ci.yml`. Before opening a PR, run the exact same checks locally:
